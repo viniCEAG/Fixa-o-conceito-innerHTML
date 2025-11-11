@@ -1,0 +1,10 @@
+<input type="text" id="campoTexto" placeholder="Digite algo">
+<button onclick="mostrarTexto()">Enviar</button>
+<p id="saida"></p>
+
+<script>
+function mostrarTexto() {
+  let valor = document.getElementById("campoTexto").value;
+  document.getElementById("saida").innerHTML = valor;
+}
+</script>

@@ -1,0 +1,10 @@
+<ul id="lista"></ul>
+<button onclick="adicionarItem()">Adicionar item</button>
+
+<script>
+function adicionarItem() {
+  let li = document.createElement("li");
+  li.innerHTML = "Novo item";
+  document.getElementById("lista").appendChild(li);
+}
+</script>

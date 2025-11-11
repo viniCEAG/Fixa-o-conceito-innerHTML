@@ -1,0 +1,9 @@
+<p id="modo">Modo Claro</p>
+<button onclick="trocarModo()">Trocar modo</button>
+
+<script>
+function trocarModo() {
+  let p = document.getElementById("modo");
+  p.innerHTML = (p.innerHTML === "Modo Claro") ? "Modo Escuro" : "Modo Claro";
+}
+</script>

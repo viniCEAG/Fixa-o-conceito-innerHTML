@@ -1,0 +1,13 @@
+<p id="texto">Este é um parágrafo que pode sumir.</p>
+<button onclick="toggleTexto()">Ocultar</button>
+
+<script>
+function toggleTexto() {
+  let p = document.getElementById("texto");
+  if (p.style.display === "none") {
+    p.style.display = "block";
+  } else {
+    p.style.display = "none";
+  }
+}
+</script>

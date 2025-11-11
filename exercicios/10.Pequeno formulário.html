@@ -1,0 +1,16 @@
+Nome: <input type="text" id="nome"><br>
+Idade: <input type="number" id="idade"><br>
+Cidade: <input type="text" id="cidade"><br>
+<button onclick="mostrarDados()">Mostrar dados</button>
+
+<div id="resultado"></div>
+
+<script>
+function mostrarDados() {
+  let nome = document.getElementById("nome").value;
+  let idade = document.getElementById("idade").value;
+  let cidade = document.getElementById("cidade").value;
+  document.getElementById("resultado").innerHTML =
+    `Olá, meu nome é ${nome}, tenho ${idade} anos e moro em ${cidade}.`;
+}
+</script>
